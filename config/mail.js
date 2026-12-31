@@ -3,7 +3,7 @@ module.exports = {
     secure: true,
     auth: {
       user: 'general@motohub.pt',
-      pass: 'REDACTED_SHARED_PASSWORD',
+      pass: process.env.MAIL_PASSWORD,
     },
     tls: {
       rejectUnauthorized: false

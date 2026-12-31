@@ -2,7 +2,7 @@ module.exports = {
     dialect: 'postgres',
     host: 'localhost',
     username: 'master',
-    password: 'REDACTED_SHARED_PASSWORD',
+    password: process.env.DB_PASSWORD,
     database: 'papDB',
     logging: false,
     define: {

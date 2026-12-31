@@ -12,7 +12,7 @@ module.exports = {
             if (user) {
                 bcrypt.compare(password, user.password, function(err, result) {
                     if (result) {
-                        const token = jwt.sign({ id: this.id }, "REDACTED_SHARED_PASSWORD");
+                        const token = jwt.sign({ id: this.id }, process.env.JWT_SECRET);
 
                         return res.json({ user, token });
                     }

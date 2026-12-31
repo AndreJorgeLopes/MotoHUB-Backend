@@ -7,8 +7,8 @@ const path = require("path");
 
 cloudinary.config({
   cloud_name: "motohub",
-  api_key: "REDACTED_CLOUDINARY_API_KEY",
-  api_secret: "REDACTED_CLOUDINARY_API_SECRET",
+  api_key: process.env.CLOUDINARY_API_KEY,
+  api_secret: process.env.CLOUDINARY_API_SECRET,
 });
 
 const storageTypes = {

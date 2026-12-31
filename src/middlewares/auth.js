@@ -9,7 +9,7 @@ module.exports = async (req, res, next) => {
   const [scheme, token] = authHeader.split(" ");
 
   try {
-    const decoded = await promisify(jwt.verify)(token, "REDACTED_SHARED_PASSWORD");
+    const decoded = await promisify(jwt.verify)(token, process.env.JWT_SECRET);
 
     req.token = decoded.id;
 
